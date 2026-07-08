@@ -1,0 +1,16 @@
+# Copyright Nixort & Itan Winter <https://github.com/Nixort/EasyPN> 2026.
+#
+# License: MIT
+# You can find the license file in the project root.
+#
+# EasyPN — version 0.1.0
+# The code was written for EasyPN.
+# 9 july 2026
+#
+# Generated binaries, test artifacts, release archives, and local certificates
+# stay out of git. Source files, scripts, README, and LICENSE remain tracked.
+
+/bin/
+*.test
+/dist/
+/certs/
